@@ -1,0 +1,10 @@
+opencv-contrib-python
+numpy
+pyttsx3
+PyQt5
+PySide6
+sounddevice
+scipy
+assemblyai
+pygame
+gTTS
