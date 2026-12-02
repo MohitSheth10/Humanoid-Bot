@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+
+# Secrets
+.env
+
+# Generated speech audio
+tts_output_*.mp3
+
+# OS files
+.DS_Store
