@@ -15,13 +15,13 @@ My school's first student-built humanoid assistant. It registers faces, recogniz
 
 **Team Members**: Aarav Jain, Arnav Sharma, Tvisha, Prisha Kapadia, Pahal Shah
 
-**My part:** I built the entire GUI and all of its features, led the team, taught my teammates Python, and delegated their work.
+**My part:** Designed and built the entire GUI and all of its features. Led the team of 6, taught my teammates Python and delegated their work.
 
 ---
 
 ## 🧠 Overview
 
-The **Humanoid Project** is a school-based research and development initiative focused on building an intelligent, interactive humanoid system. AURA was designed, coded and built by students.
+A team of 6 students designed, coded and built AURA, and I led the coding.
 
 **My story:** I was inspired by Jarvis from Iron Man when I designed the GUI, and that gave me the idea of a pulsing orb. It looked close to impossible to build, but I knew AURA wouldn't feel complete without a heartbeat. Now I can't imagine AURA without it.
 
@@ -66,7 +66,7 @@ Python, OpenCV (face detection), LBPH with a KNN fallback (face recognition), Py
 
 ---
 
-AURA in ACTION 🔥
+AURA in action
 
 <img width="374" height="512" alt="AURA on screen" src="https://github.com/user-attachments/assets/8d93d4d7-6b22-4775-90e9-6b70f8522d55" />
 
