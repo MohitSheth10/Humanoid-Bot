@@ -44,7 +44,7 @@ Python, OpenCV (face detection), LBPH with a KNN fallback (face recognition), Py
 
 ## ▶️ How to Run
 
-1. Install Python 3 and the libraries: `pip install opencv-contrib-python numpy pyttsx3 PyQt5 sounddevice scipy assemblyai pygame`
+1. Install Python 3 and the libraries: `pip install -r requirements.txt`
 2. Get your own AssemblyAI API key and set it as an environment variable named `ASSEMBLYAI_API_KEY` (for example, `setx ASSEMBLYAI_API_KEY "your-key"` in Windows PowerShell, then reopen the terminal).
 3. Run `python HumanoidGui.py`. The GUI starts the other scripts for you:
    - `train.py` registers a new face from webcam samples
