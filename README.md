@@ -1,6 +1,6 @@
-# 🤖 AURA: Automated Unified Robotic Assistant
+# AURA: Automated Unified Robotic Assistant
 
-**A face-recognizing humanoid assistant built by a student team and presented to 3,000+ people.**
+A face-recognizing humanoid assistant built by a student team and presented to 3,000+ people.
 
 More by Mohit: [Soul Sync](https://github.com/MohitSheth10/Soul-Sync) · [Rail-Guard](https://github.com/MohitSheth10/Rail-Guard) · Quorum (code not yet released) · [All projects](https://github.com/MohitSheth10?tab=repositories)
 
@@ -11,23 +11,23 @@ My school's first student-built humanoid assistant. It registers faces, recogniz
 </p>
 
 ### Developed by the Humanoid Team
-**Head Coder and Team Lead: Mohit Sheth**
+Head Coder and Team Lead: Mohit Sheth
 
-**Team Members**: Aarav Jain, Arnav Sharma, Tvisha, Prisha Kapadia, Pahal Shah
+Team Members: Aarav Jain, Arnav Sharma, Tvisha, Prisha Kapadia, Pahal Shah
 
-**My part:** Designed and built the entire GUI and all of its features. Led the team of 6, taught my teammates Python and delegated their work.
+My part: I led the team of 6 and wrote the whole GUI and all of its features. I also taught my teammates Python and delegated their work.
 
 ---
 
-## 🧠 Overview
+## Overview
 
 A team of 6 students designed, coded and built AURA, and I led the coding.
 
-**My story:** I was inspired by Jarvis from Iron Man when I designed the GUI, and that gave me the idea of a pulsing orb. It looked close to impossible to build, but I knew AURA wouldn't feel complete without a heartbeat. Now I can't imagine AURA without it.
+I was inspired by Jarvis from Iron Man when I designed the GUI, and that gave me the idea of a pulsing orb. It looked close to impossible to build, but I knew AURA wouldn't feel complete without a heartbeat. Now I can't imagine AURA without it.
 
 ---
 
-## 🌟 Key Features
+## Features
 
 - Face registration from webcam samples
 - Recognizes registered users and greets them out loud
@@ -36,13 +36,13 @@ A team of 6 students designed, coded and built AURA, and I led the coding.
 
 ---
 
-## 🛠 Built With
+## Built with
 
 Python, OpenCV (face detection), LBPH with a KNN fallback (face recognition), PyQt5 (interface), AssemblyAI (speech-to-text), pyttsx3 (spoken replies)
 
 ---
 
-## ▶️ How to Run
+## How to run
 
 1. Install Python 3 and the libraries: `pip install -r requirements.txt`
 2. Get your own AssemblyAI API key and set it as an environment variable named `ASSEMBLYAI_API_KEY` (for example, `setx ASSEMBLYAI_API_KEY "your-key"` in Windows PowerShell, then reopen the terminal).
@@ -53,14 +53,14 @@ Python, OpenCV (face detection), LBPH with a KNN fallback (face recognition), Py
 
 ---
 
-## ⚠️ Known Limitations
+## Known limitations
 
 - Answers come from a fixed list of school facts matched by keywords, so AURA can't answer other questions yet.
 - Speech-to-text needs an internet connection and an AssemblyAI key.
 
 ---
 
-## 📰 In the press
+## In the press
 
 <img src="docs/education-guide-2025-12-17.jpg" alt="Times of India Education Guide page, December 17, 2025, featuring AURA" width="480" />
 
